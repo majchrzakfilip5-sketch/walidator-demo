@@ -1,0 +1,23 @@
+# Wyniki uruchomień lokalnych (pliki demo w demo/ są w repo celowo)
+output/
+inbox/
+processed/
+*.db
+
+# Złożona strona: odtwarzalna poleceniem python scripts/export_web.py
+site/
+
+# Powiązanie z projektem na Vercel: lokalne
+.vercel/
+
+# Sekrety
+.env
+.env.*
+!.env.example
+
+# Środowisko
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/

@@ -1,0 +1,126 @@
+# =====================================================================
+#  Konfiguracja dema: fikcyjny sklep z artykułami do domu i majsterkowania.
+#
+#  Mapowanie kolumn, reguły, drzewo kategorii i format pliku importu.
+#  Dostosowanie narzędzia do innego sklepu to edycja tego pliku, kod
+#  pozostaje bez zmian.
+# =====================================================================
+
+# --- Plik źródłowy -----------------------------------------------------
+source:
+  sheet: null            # null = pierwszy arkusz; można podać nazwę arkusza
+  # Pole wewnętrzne -> nagłówki akceptowane w pliku źródłowym.
+  # Porównanie ignoruje wielkość liter, polskie znaki, spacje i podkreślenia.
+  fields:
+    sku:
+      label: SKU
+      headers: [SKU, Indeks, Kod produktu]
+      required: true
+    ean:
+      label: EAN
+      headers: [EAN, EAN13, EAN-13, Kod EAN, Kod kreskowy]
+      required: true
+    name:
+      label: Nazwa
+      headers: [Nazwa, Nazwa produktu]
+      required: true
+    weight:
+      label: Waga
+      headers: [Waga, Waga brutto, Waga produktu]
+      required: true
+    price:
+      label: Cena
+      headers: [Cena, Cena brutto, Cena PLN]
+      required: true
+    category:
+      label: Kategoria
+      headers: [Kategoria, Kategoria sklepu]
+      required: false
+    description:
+      label: Opis
+      headers: [Opis, Opis produktu]
+      required: false
+
+# --- Reguły walidacji (warstwa 1, zwykły kod, bez AI) -------------------
+rules:
+  # Waga bez jednostki ("450"): null = błąd, "g" lub "kg" = przyjmij tę jednostkę.
+  weight_unit_if_missing: null
+  # Porównaj wagę zapisaną w nazwie ("Młotek 500 g") z kolumną Waga.
+  check_weight_in_name: true
+  # Cena poza tym zakresem to błąd w danych, który sprawdza człowiek.
+  min_price: 1.00
+  max_price: 5000.00
+  # Demo nie korzysta z kartoteki produktów ani cennika: wszystkie produkty są nowe.
+  price_list: null
+  product_master: null
+
+# --- AI (warstwa 2): tylko nazwa i opis produktu ------------------------
+ai:
+  shop_description: sklep internetowy z artykułami do domu i majsterkowania
+  # Odpowiedzi modelu przygotowane wcześniej i zapisane w pliku. Domyślnie narzędzie je
+  # odtwarza (tryb replay), więc demo nie wysyła żadnych zapytań do API i zawsze daje
+  # ten sam wynik. Tryb na żywo: python -m walidator run ... --ai live (wymaga LLM_API_KEY).
+  replay_file: ai_odpowiedzi.json
+  # Tryb live: adres i model z .env (LLM_BASE_URL, LLM_MODEL), dowolne API zgodne
+  # z formatem chat completions. Klucz wyłącznie w zmiennej LLM_API_KEY, nigdy tutaj.
+  base_url: ""
+  model: ""
+  temperature: 0
+  max_tokens: 4000
+  batch_size: 10
+  max_parallel: 4
+  api_retries: 3
+  timeout_seconds: 45
+  # Pewność >= progu: kategoria i nazwa z AI wchodzą do danych automatycznie.
+  # Pewność < progu: wiersz trafia do ręcznej weryfikacji z propozycją AI.
+  confidence_threshold: 0.8
+  # false: kategoria z pliku różna od propozycji AI nie blokuje wiersza, decyduje próg pewności.
+  review_on_category_conflict: false
+  # Drzewo kategorii sklepu: "Dział > Kategoria". AI wybiera wyłącznie z tej listy.
+  categories:
+    - Narzędzia > Ręczne
+    - Narzędzia > Elektronarzędzia
+    - Narzędzia > Pomiarowe
+    - Elementy złączne > Wkręty i śruby
+    - Elementy złączne > Kołki i kotwy
+    - Elementy złączne > Gwoździe i nity
+    - Oświetlenie > Żarówki
+    - Oświetlenie > Lampy wewnętrzne
+    - Oświetlenie > Lampy zewnętrzne
+    - Kuchnia > Garnki i patelnie
+    - Kuchnia > Przybory kuchenne
+    - Kuchnia > Przechowywanie
+    - Ogród > Narzędzia ogrodowe
+    - Ogród > Nawadnianie
+    - Ogród > Doniczki
+    - Meble > Półki i regały
+    - Meble > Stoliki i taborety
+    - Meble > Meble ogrodowe
+    - Inne
+  segments: []
+  # Stawki modelu do szacowania kosztu w trybie live: USD za 1 mln tokenów.
+  pricing:
+    input_per_1m: 0
+    input_cached_per_1m: 0
+    output_per_1m: 0
+  usd_to_pln: 4.0
+
+# --- Wyjście (warstwa 3) ------------------------------------------------
+output:
+  dir: output
+  import_csv:
+    file: clean_import.csv
+    separator: ";"
+    # UTF-8 z BOM: Excel poprawnie pokazuje polskie znaki.
+    encoding: utf-8-sig
+    decimal_separator: ","
+    columns:
+      - {header: SKU, field: sku}
+      - {header: EAN, field: ean}
+      - {header: Nazwa, field: name}
+      - {header: Waga_g, field: weight_g}
+      - {header: Cena_PLN, field: price}
+      - {header: Kategoria, field: category}
+  error_report: error_report.xlsx
+  manual_review: manual_review.xlsx
+  sqlite: products.db

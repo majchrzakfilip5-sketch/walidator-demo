@@ -1,0 +1,303 @@
+{
+ "opis": "Odpowiedzi AI przygotowane wcześniej i zapisane w pliku. Narzędzie odtwarza je w trybie replay, bez żadnych wywołań API. Przygotował je model językowy w trakcie budowy dema (w rozmowie z asystentem AI, nie przez klienta API z tego repozytorium), osobno dla każdego wiersza i wyłącznie na podstawie nazwy i opisu produktu, czyli tych samych danych, które w trybie live trafiają do API. Pewność to ocena modelu. Pole 'name' to nazwa z pliku wejściowego: gdy plik się zmieni, odpowiedź nie zostanie użyta dla innego produktu.",
+ "przygotowano": "2026-11-28",
+ "plik_wejsciowy": "produkty_sklep.xlsx",
+ "odpowiedzi": [
+  {
+   "id": 2,
+   "name": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+   "category": "Narzędzia > Ręczne",
+   "normalized_name": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+   "confidence": 0.97,
+   "reasoning": "Młotek ślusarski to typowe narzędzie ręczne."
+  },
+  {
+   "id": 3,
+   "name": "WKRETARKA AKUM. 18V 2X AKU + WALIZKA",
+   "category": "Narzędzia > Elektronarzędzia",
+   "normalized_name": "Wkrętarka akumulatorowa 18 V, 2 akumulatory, walizka",
+   "confidence": 0.97,
+   "reasoning": "Wkrętarka akumulatorowa to elektronarzędzie."
+  },
+  {
+   "id": 4,
+   "name": "Poziomica aluminiowa 60 cm",
+   "category": "Narzędzia > Pomiarowe",
+   "normalized_name": "Poziomica aluminiowa 60 cm",
+   "confidence": 0.95,
+   "reasoning": "Poziomica służy do pomiaru i poziomowania."
+  },
+  {
+   "id": 5,
+   "name": "Miara zwijana 5m",
+   "category": "Narzędzia > Pomiarowe",
+   "normalized_name": "Miara zwijana 5 m",
+   "confidence": 0.94,
+   "reasoning": "Taśma miernicza to narzędzie pomiarowe, nie ogólne narzędzie ręczne."
+  },
+  {
+   "id": 6,
+   "name": "Wkręty do drewna 4x40 ocynk. 200 szt",
+   "category": "Elementy złączne > Wkręty i śruby",
+   "normalized_name": "Wkręty do drewna 4 x 40 mm, ocynkowane, 200 szt.",
+   "confidence": 0.98,
+   "reasoning": "Wkręty do drewna, jednoznacznie wkręty i śruby."
+  },
+  {
+   "id": 7,
+   "name": "KOLKI ROZPOROWE 8MM 50SZT",
+   "category": "Elementy złączne > Kołki i kotwy",
+   "normalized_name": "Kołki rozporowe 8 mm, 50 szt.",
+   "confidence": 0.97,
+   "reasoning": "Kołki rozporowe do betonu i cegły."
+  },
+  {
+   "id": 8,
+   "name": "Gwoździe budowlane 3,1x90 1kg",
+   "category": "Elementy złączne > Gwoździe i nity",
+   "normalized_name": "Gwoździe budowlane 3,1 x 90 mm, 1 kg",
+   "confidence": 0.98,
+   "reasoning": "Gwoździe stalowe, jednoznacznie gwoździe i nity."
+  },
+  {
+   "id": 9,
+   "name": "Śruby M8x60 z nakrętką, 10 szt.",
+   "category": "Elementy złączne > Wkręty i śruby",
+   "normalized_name": "Śruby M8 x 60 mm z nakrętką, 10 szt.",
+   "confidence": 0.96,
+   "reasoning": "Śruby z nakrętkami to elementy złączne z kategorii wkręty i śruby."
+  },
+  {
+   "id": 10,
+   "name": "Żarówka LED E27 10W ciepła biel",
+   "category": "Oświetlenie > Żarówki",
+   "normalized_name": "Żarówka LED E27 10 W, ciepła biel",
+   "confidence": 0.98,
+   "reasoning": "Żarówka LED z trzonkiem E27."
+  },
+  {
+   "id": 11,
+   "name": "zarowka led gu10 5w x3",
+   "category": "Oświetlenie > Żarówki",
+   "normalized_name": "Żarówki LED GU10 5 W, 3 szt.",
+   "confidence": 0.96,
+   "reasoning": "Zestaw żarówek LED z trzonkiem GU10."
+  },
+  {
+   "id": 12,
+   "name": "Lampa wisząca loft czarna",
+   "category": "Oświetlenie > Lampy wewnętrzne",
+   "normalized_name": "Lampa wisząca loft czarna",
+   "confidence": 0.95,
+   "reasoning": "Lampa wisząca z kloszem do wnętrz."
+  },
+  {
+   "id": 13,
+   "name": "Lampa solarna ogrodowa wbijana",
+   "category": "Oświetlenie > Lampy zewnętrzne",
+   "normalized_name": "Lampa solarna ogrodowa wbijana",
+   "confidence": 0.9,
+   "reasoning": "Lampa solarna wbijana w ziemię; oświetlenie zewnętrzne, choć kojarzy się też z ogrodem."
+  },
+  {
+   "id": 14,
+   "name": "Kinkiet zewnętrzny z czujnikiem ruchu",
+   "category": "Oświetlenie > Lampy zewnętrzne",
+   "normalized_name": "Kinkiet zewnętrzny z czujnikiem ruchu",
+   "confidence": 0.95,
+   "reasoning": "Oprawa ścienna IP44 montowana na zewnątrz."
+  },
+  {
+   "id": 15,
+   "name": "Garnek stalowy 5 l z pokrywką",
+   "category": "Kuchnia > Garnki i patelnie",
+   "normalized_name": "Garnek stalowy 5 l z pokrywką",
+   "confidence": 0.98,
+   "reasoning": "Garnek ze stali nierdzewnej."
+  },
+  {
+   "id": 16,
+   "name": "PATELNIA 28CM NON-STICK",
+   "category": "Kuchnia > Garnki i patelnie",
+   "normalized_name": "Patelnia 28 cm z powłoką nieprzywierającą",
+   "confidence": 0.98,
+   "reasoning": "Patelnia z powłoką nieprzywierającą."
+  },
+  {
+   "id": 17,
+   "name": "Zestaw noży kuchennych 5 el. w bloku",
+   "category": "Kuchnia > Przybory kuchenne",
+   "normalized_name": "Zestaw noży kuchennych 5 el. w bloku",
+   "confidence": 0.9,
+   "reasoning": "Noże kuchenne to przybory kuchenne; drzewo nie ma osobnej kategorii na noże."
+  },
+  {
+   "id": 18,
+   "name": "Pojemniki na żywność szklane 3 szt.",
+   "category": "Kuchnia > Przechowywanie",
+   "normalized_name": "Szklane pojemniki na żywność, 3 szt.",
+   "confidence": 0.97,
+   "reasoning": "Hermetyczne pojemniki do przechowywania żywności."
+  },
+  {
+   "id": 19,
+   "name": "Deska do krojenia bambusowa",
+   "category": "Kuchnia > Przybory kuchenne",
+   "normalized_name": "Deska do krojenia bambusowa",
+   "confidence": 0.95,
+   "reasoning": "Deska do krojenia to przybór kuchenny."
+  },
+  {
+   "id": 20,
+   "name": "Sekator nożycowy",
+   "category": "Ogród > Narzędzia ogrodowe",
+   "normalized_name": "Sekator nożycowy",
+   "confidence": 0.88,
+   "reasoning": "Sekator do gałęzi służy do prac w ogrodzie, choć jest też narzędziem ręcznym."
+  },
+  {
+   "id": 21,
+   "name": "Wąż ogrodowy 1/2 cala 20 m",
+   "category": "Ogród > Nawadnianie",
+   "normalized_name": "Wąż ogrodowy 1/2 cala 20 m",
+   "confidence": 0.97,
+   "reasoning": "Wąż ogrodowy do podlewania."
+  },
+  {
+   "id": 22,
+   "name": "Konewka 10 l",
+   "category": "Ogród > Nawadnianie",
+   "normalized_name": "Konewka 10 l",
+   "confidence": 0.86,
+   "reasoning": "Konewka służy do podlewania, najbliżej jej do nawadniania."
+  },
+  {
+   "id": 23,
+   "name": "Doniczka ceramiczna 20cm",
+   "category": "Ogród > Doniczki",
+   "normalized_name": "Doniczka ceramiczna 20 cm",
+   "confidence": 0.97,
+   "reasoning": "Ceramiczna doniczka z otworem odpływowym."
+  },
+  {
+   "id": 24,
+   "name": "Osłonka na doniczkę wisząca makrama",
+   "category": "Ogród > Doniczki",
+   "normalized_name": "Osłonka wisząca na doniczkę, makrama",
+   "confidence": 0.84,
+   "reasoning": "Osłonka na doniczkę pasuje do doniczek, choć bywa traktowana jak dekoracja."
+  },
+  {
+   "id": 25,
+   "name": "Regał metalowy 5 półek 180x90x40",
+   "category": "Meble > Półki i regały",
+   "normalized_name": "Regał metalowy, 5 półek, 180 x 90 x 40",
+   "confidence": 0.97,
+   "reasoning": "Regał metalowy z półkami."
+  },
+  {
+   "id": 26,
+   "name": "Półka ścienna dębowa 80 cm",
+   "category": "Meble > Półki i regały",
+   "normalized_name": "Półka ścienna dębowa 80 cm",
+   "confidence": 0.97,
+   "reasoning": "Półka ścienna z drewna."
+  },
+  {
+   "id": 27,
+   "name": "Taboret drewniany",
+   "category": "Meble > Stoliki i taborety",
+   "normalized_name": "Taboret drewniany",
+   "confidence": 0.96,
+   "reasoning": "Taboret z drewna sosnowego."
+  },
+  {
+   "id": 28,
+   "name": "Krzesło ogrodowe składane",
+   "category": "Meble > Meble ogrodowe",
+   "normalized_name": "Krzesło ogrodowe składane",
+   "confidence": 0.95,
+   "reasoning": "Składane krzesło do ogrodu i na balkon."
+  },
+  {
+   "id": 29,
+   "name": "Stolik kawowy okrągły",
+   "category": "Meble > Stoliki i taborety",
+   "normalized_name": "Stolik kawowy okrągły",
+   "confidence": 0.96,
+   "reasoning": "Stolik kawowy to mebel z kategorii stoliki i taborety."
+  },
+  {
+   "id": 30,
+   "name": "Uniwersalny organizer 3w1",
+   "category": "Kuchnia > Przechowywanie",
+   "normalized_name": "Organizer uniwersalny 3w1",
+   "confidence": 0.48,
+   "reasoning": "Opis wskazuje szufladę, warsztat i kuchnię; produkt pasuje do kilku działów."
+  },
+  {
+   "id": 31,
+   "name": "ZEST. MONT. 120EL.",
+   "category": "Elementy złączne > Wkręty i śruby",
+   "normalized_name": "Zestaw montażowy 120 el.",
+   "confidence": 0.52,
+   "reasoning": "Skrót sugeruje zestaw montażowy; bez opisu nie wiadomo, czy to wkręty i kołki, czy narzędzia."
+  },
+  {
+   "id": 32,
+   "name": "Taśma LED 5 m z pilotem",
+   "category": "Oświetlenie > Lampy wewnętrzne",
+   "normalized_name": "Taśma LED 5 m z pilotem",
+   "confidence": 0.68,
+   "reasoning": "Oświetlenie do wnętrz, ale taśma LED to nie lampa ani żarówka; drzewo nie ma dla niej miejsca."
+  },
+  {
+   "id": 33,
+   "name": "Rękawice robocze powlekane rozm. 10",
+   "category": "Ogród > Narzędzia ogrodowe",
+   "normalized_name": "Rękawice robocze powlekane, rozmiar 10",
+   "confidence": 0.58,
+   "reasoning": "Rękawice do ogrodu, na budowę i do warsztatu; drzewo nie ma kategorii na odzież roboczą."
+  },
+  {
+   "id": 34,
+   "name": "Wiertła do betonu zestaw 5szt 4-10mm",
+   "category": "Narzędzia > Elektronarzędzia",
+   "normalized_name": "Wiertła do betonu, zestaw 5 szt., 4-10 mm",
+   "confidence": 0.83,
+   "reasoning": "Wiertła to osprzęt do wiertarki; najbliższa kategoria w drzewie to elektronarzędzia."
+  },
+  {
+   "id": 35,
+   "name": "Szczypce uniwersalne 180mm",
+   "category": "Narzędzia > Ręczne",
+   "normalized_name": "Szczypce uniwersalne 180 mm",
+   "confidence": 0.97,
+   "reasoning": "Szczypce kombinerki to narzędzie ręczne."
+  },
+  {
+   "id": 36,
+   "name": "Kotwa stalowa M10 z hakiem 4 szt.",
+   "category": "Elementy złączne > Kołki i kotwy",
+   "normalized_name": "Kotwy stalowe M10 z hakiem, 4 szt.",
+   "confidence": 0.97,
+   "reasoning": "Kotwy rozporowe do betonu."
+  },
+  {
+   "id": 37,
+   "name": "Nożyce do żywopłotu",
+   "category": "Ogród > Narzędzia ogrodowe",
+   "normalized_name": "Nożyce do żywopłotu",
+   "confidence": 0.97,
+   "reasoning": "Ręczne nożyce do żywopłotu to narzędzie ogrodowe."
+  },
+  {
+   "id": 39,
+   "name": "Garnek stalowy 5 l z pokrywką",
+   "category": "Kuchnia > Garnki i patelnie",
+   "normalized_name": "Garnek stalowy 5 l z pokrywką",
+   "confidence": 0.98,
+   "reasoning": "Garnek ze stali nierdzewnej."
+  }
+ ]
+}

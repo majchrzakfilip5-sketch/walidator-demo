@@ -1,0 +1,3599 @@
+{
+ "id": "01",
+ "file": "produkty_sklep.xlsx",
+ "label": "Sklep: dom i majsterkowanie",
+ "run": {
+  "recorded_at": "2026-11-28T12:30:06",
+  "mode": "replay",
+  "model": "odpowiedzi AI zapisane wcześniej (ai_odpowiedzi.json)",
+  "duration_s": 0.14,
+  "cost_usd": 0.0,
+  "cost_pln": 0.0,
+  "requests": 0,
+  "threshold": 0.8
+ },
+ "summary": {
+  "rows_in": 40,
+  "ready": 23,
+  "review": 14,
+  "review_data": 10,
+  "review_ai": 4,
+  "fixed_rows": 37,
+  "critical": 12,
+  "warnings": 4,
+  "fixes": 74,
+  "rule_fixes": 29,
+  "ai_fixes": 45,
+  "rule_fixed_rows": 22,
+  "sent_to_ai": 37,
+  "skipped": 3,
+  "in_master": 0,
+  "ai_applied": 33,
+  "ai_below": 4,
+  "cat_filled": 16,
+  "cat_fixed": 15,
+  "cat_kept": 2,
+  "cat_review": 4,
+  "names_ai": 16,
+  "cat_fixed_ai": 13,
+  "cat_fixed_rule": 2,
+  "cat_empty": 20,
+  "categories": 19,
+  "from_ai": 45
+ },
+ "category_rows": {
+  "filled": [
+   2,
+   4,
+   7,
+   11,
+   13,
+   15,
+   18,
+   21,
+   22,
+   24,
+   25,
+   27,
+   35,
+   36,
+   37,
+   39
+  ],
+  "fixed": [
+   3,
+   5,
+   6,
+   9,
+   10,
+   12,
+   14,
+   17,
+   19,
+   20,
+   23,
+   26,
+   28,
+   29,
+   34
+  ],
+  "kept": [
+   8,
+   16
+  ],
+  "review": [
+   30,
+   31,
+   32,
+   33
+  ]
+ },
+ "ai_changes": {
+  "Kategoria": 29,
+  "Nazwa": 16
+ },
+ "fixes_by_field": {
+  "Waga": 18,
+  "Cena": 5,
+  "EAN": 2,
+  "Kategoria": 2,
+  "Nazwa": 1,
+  "SKU": 1
+ },
+ "review_groups": [
+  {
+   "title": "Niska pewność AI",
+   "rows": [
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "title": "Brak wartości w polu wymaganym",
+   "rows": [
+    9,
+    27
+   ]
+  },
+  {
+   "title": "Ten sam SKU w innym wierszu",
+   "rows": [
+    15,
+    39
+   ]
+  },
+  {
+   "title": "Ten sam kod EAN w innym wierszu",
+   "rows": [
+    15,
+    39
+   ]
+  },
+  {
+   "title": "Kod EAN z literówką (nie zgadza się ostatnia cyfra)",
+   "rows": [
+    35,
+    37
+   ]
+  },
+  {
+   "title": "Cena musi być większa od zera",
+   "rows": [
+    19
+   ]
+  },
+  {
+   "title": "Nie można ustalić wagi",
+   "rows": [
+    22
+   ]
+  },
+  {
+   "title": "Cena poza zakresem cen sklepu",
+   "rows": [
+    29
+   ]
+  },
+  {
+   "title": "Kod EAN nie ma 13 cyfr",
+   "rows": [
+    36
+   ]
+  }
+ ],
+ "log": [
+  {
+   "t": 0.0,
+   "kind": "info",
+   "text": "Plik: produkty_sklep.xlsx"
+  },
+  {
+   "t": 0.0,
+   "kind": "step",
+   "text": "[1/3] Reguły walidacji..."
+  },
+  {
+   "t": 0.016,
+   "kind": "info",
+   "text": "wczytano 40 wierszy, 7 kolumn rozpoznanych"
+  },
+  {
+   "t": 0.016,
+   "kind": "ok",
+   "text": "30 poprawek automatycznych (wagi 18, ceny 5, kategorie 3, EAN 2, nazwy 1, SKU 1)"
+  },
+  {
+   "t": 0.016,
+   "kind": "ok",
+   "text": "pominięto 3 zduplikowane wiersze (wiersz 38 = 2, 40 = 7, 41 = 21)"
+  },
+  {
+   "t": 0.016,
+   "kind": "review",
+   "text": "12 błędów w danych w 10 wierszach: te wiersze idą do ręcznej weryfikacji"
+  },
+  {
+   "t": 0.016,
+   "kind": "step",
+   "text": "[2/3] AI: kategoryzacja 37 wierszy (odpowiedzi zapisane wcześniej, bez wywołań API)..."
+  },
+  {
+   "t": 0.017,
+   "kind": "info",
+   "text": "odtworzono zapisane odpowiedzi AI: 37/37 poprawnych (ai_odpowiedzi.json)"
+  },
+  {
+   "t": 0.017,
+   "kind": "ok",
+   "text": "33 wiersze z pewnością ≥ 80%: zmiany weszły automatycznie"
+  },
+  {
+   "t": 0.017,
+   "kind": "info",
+   "text": "kategorie: uzupełnione 16, poprawione 15, potwierdzone 2; nazwy poprawione 16"
+  },
+  {
+   "t": 0.017,
+   "kind": "review",
+   "text": "4 wiersze z pewnością < 80%: propozycja AI do ręcznej weryfikacji"
+  },
+  {
+   "t": 0.017,
+   "kind": "step",
+   "text": "[3/3] Zapis wyników..."
+  },
+  {
+   "t": 0.019,
+   "kind": "ok",
+   "text": "clean_import.csv: 23 wiersze gotowych do importu"
+  },
+  {
+   "t": 0.095,
+   "kind": "ok",
+   "text": "error_report.xlsx: 93 pozycje"
+  },
+  {
+   "t": 0.122,
+   "kind": "ok",
+   "text": "manual_review.xlsx: 14 wierszy do weryfikacji"
+  },
+  {
+   "t": 0.142,
+   "kind": "ok",
+   "text": "products.db: zaimportowano 23 produkty (import #1)"
+  },
+  {
+   "t": 0.142,
+   "kind": "done",
+   "text": "Gotowe w 0,1 s, bez wywołań API"
+  }
+ ],
+ "rows": [
+  {
+   "row": 2,
+   "sku": "PR-1001",
+   "status": "ready",
+   "name": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+   "summary": "AI: kategoria 97%, 0,5 kg → 500 g",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+     "after": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000000840147",
+     "after": "2000000840147",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "0,5 kg",
+     "after": "500 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "34,99 zł",
+     "after": "34,99",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Narzędzia > Ręczne",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "500"
+    },
+    {
+     "severity": "fixed",
+     "title": "Cena zapisana jako liczba",
+     "field": "Cena",
+     "detail": "",
+     "fix": "34.99"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Narzędzia > Ręczne"
+    }
+   ],
+   "ai": {
+    "category": "Narzędzia > Ręczne",
+    "name": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+    "confidence": 0.97,
+    "reasoning": "Młotek ślusarski to typowe narzędzie ręczne.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 3,
+   "sku": "PR-1002",
+   "status": "ready",
+   "name": "Wkrętarka akumulatorowa 18 V, 2 akumulatory, walizka",
+   "summary": "AI: nowa kategoria 97% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "WKRETARKA AKUM. 18V 2X AKU + WALIZKA",
+     "after": "Wkrętarka akumulatorowa 18 V, 2 akumulatory, walizka",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000001632079",
+     "after": "2000001632079",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,6 kg",
+     "after": "1600 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "349,00",
+     "after": "349,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Elektronarzedzia",
+     "after": "Narzędzia > Elektronarzędzia",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1600"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: WKRETARKA AKUM. 18V 2X AKU + WALIZKA; pewność 97%",
+     "fix": "Wkrętarka akumulatorowa 18 V, 2 akumulatory, walizka"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Elektronarzedzia' (spoza drzewa kategorii); pewność 97%",
+     "fix": "Narzędzia > Elektronarzędzia"
+    }
+   ],
+   "ai": {
+    "category": "Narzędzia > Elektronarzędzia",
+    "name": "Wkrętarka akumulatorowa 18 V, 2 akumulatory, walizka",
+    "confidence": 0.97,
+    "reasoning": "Wkrętarka akumulatorowa to elektronarzędzie.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 4,
+   "sku": "PR-1003",
+   "status": "ready",
+   "name": "Poziomica aluminiowa 60 cm",
+   "summary": "AI: kategoria 95%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Poziomica aluminiowa 60 cm",
+     "after": "Poziomica aluminiowa 60 cm",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000002424000",
+     "after": "2000002424000",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "420 g",
+     "after": "420 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "39.9",
+     "after": "39,90",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Narzędzia > Pomiarowe",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 95%",
+     "fix": "Narzędzia > Pomiarowe"
+    }
+   ],
+   "ai": {
+    "category": "Narzędzia > Pomiarowe",
+    "name": "Poziomica aluminiowa 60 cm",
+    "confidence": 0.95,
+    "reasoning": "Poziomica służy do pomiaru i poziomowania.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 5,
+   "sku": "PR-1004",
+   "status": "ready",
+   "name": "Miara zwijana 5 m",
+   "summary": "AI: nowa kategoria 94% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Miara zwijana 5m",
+     "after": "Miara zwijana 5 m",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000003215935",
+     "after": "2000003215935",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "180 g",
+     "after": "180 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "19.99",
+     "after": "19,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "narzedzia reczne",
+     "after": "Narzędzia > Pomiarowe",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Miara zwijana 5m; pewność 94%",
+     "fix": "Miara zwijana 5 m"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'narzedzia reczne' (inna kategoria z drzewa); pewność 94%",
+     "fix": "Narzędzia > Pomiarowe"
+    }
+   ],
+   "ai": {
+    "category": "Narzędzia > Pomiarowe",
+    "name": "Miara zwijana 5 m",
+    "confidence": 0.94,
+    "reasoning": "Taśma miernicza to narzędzie pomiarowe, nie ogólne narzędzie ręczne.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 6,
+   "sku": "PR-1005",
+   "status": "ready",
+   "name": "Wkręty do drewna 4 x 40 mm, ocynkowane, 200 szt.",
+   "summary": "AI: nowa kategoria 98% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Wkręty do drewna 4x40 ocynk. 200 szt",
+     "after": "Wkręty do drewna 4 x 40 mm, ocynkowane, 200 szt.",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2 000004 007867",
+     "after": "2000004007867",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "0,6 kg",
+     "after": "600 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "24,50",
+     "after": "24,50",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Wkręty",
+     "after": "Elementy złączne > Wkręty i śruby",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Usunięto spacje i myślniki z EAN",
+     "field": "EAN",
+     "detail": "",
+     "fix": "2000004007867"
+    },
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "600"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Wkręty do drewna 4x40 ocynk. 200 szt; pewność 98%",
+     "fix": "Wkręty do drewna 4 x 40 mm, ocynkowane, 200 szt."
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Wkręty' (spoza drzewa kategorii); pewność 98%",
+     "fix": "Elementy złączne > Wkręty i śruby"
+    }
+   ],
+   "ai": {
+    "category": "Elementy złączne > Wkręty i śruby",
+    "name": "Wkręty do drewna 4 x 40 mm, ocynkowane, 200 szt.",
+    "confidence": 0.98,
+    "reasoning": "Wkręty do drewna, jednoznacznie wkręty i śruby.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 7,
+   "sku": "PR-1006",
+   "status": "ready",
+   "name": "Kołki rozporowe 8 mm, 50 szt.",
+   "summary": "AI: kategoria 97% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "KOLKI ROZPOROWE 8MM 50SZT",
+     "after": "Kołki rozporowe 8 mm, 50 szt.",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000004799793",
+     "after": "2000004799793",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "150 g",
+     "after": "150 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "12,99 zł",
+     "after": "12,99",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Elementy złączne > Kołki i kotwy",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Cena zapisana jako liczba",
+     "field": "Cena",
+     "detail": "",
+     "fix": "12.99"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: KOLKI ROZPOROWE 8MM 50SZT; pewność 97%",
+     "fix": "Kołki rozporowe 8 mm, 50 szt."
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Elementy złączne > Kołki i kotwy"
+    }
+   ],
+   "ai": {
+    "category": "Elementy złączne > Kołki i kotwy",
+    "name": "Kołki rozporowe 8 mm, 50 szt.",
+    "confidence": 0.97,
+    "reasoning": "Kołki rozporowe do betonu i cegły.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 8,
+   "sku": "PR-1007",
+   "status": "ready",
+   "name": "Gwoździe budowlane 3,1 x 90 mm, 1 kg",
+   "summary": "AI: kategoria OK 98% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Gwoździe budowlane 3,1x90 1kg",
+     "after": "Gwoździe budowlane 3,1 x 90 mm, 1 kg",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000005591723",
+     "after": "2000005591723",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1 kg",
+     "after": "1000 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "16,90",
+     "after": "16,90",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Elementy złączne > Gwoździe i nity",
+     "after": "Elementy złączne > Gwoździe i nity",
+     "source": null,
+     "state": "same"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1000"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Gwoździe budowlane 3,1x90 1kg; pewność 98%",
+     "fix": "Gwoździe budowlane 3,1 x 90 mm, 1 kg"
+    }
+   ],
+   "ai": {
+    "category": "Elementy złączne > Gwoździe i nity",
+    "name": "Gwoździe budowlane 3,1 x 90 mm, 1 kg",
+    "confidence": 0.98,
+    "reasoning": "Gwoździe stalowe, jednoznacznie gwoździe i nity.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "kept",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 9,
+   "sku": "PR-1008",
+   "status": "review",
+   "name": "Śruby M8 x 60 mm z nakrętką, 10 szt.",
+   "summary": "Brak wartości w polu wymaganym",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Śruby M8x60 z nakrętką, 10 szt.",
+     "after": "Śruby M8 x 60 mm z nakrętką, 10 szt.",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000006383655",
+     "after": "2000006383655",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "",
+     "after": "",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "9,99",
+     "after": "9,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Złączne",
+     "after": "Elementy złączne > Wkręty i śruby",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Brak wartości w polu wymaganym",
+     "field": "Waga",
+     "detail": "kolumna 'Waga' jest wymagana",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Śruby M8x60 z nakrętką, 10 szt.; pewność 96%",
+     "fix": "Śruby M8 x 60 mm z nakrętką, 10 szt."
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Złączne' (spoza drzewa kategorii); pewność 96%",
+     "fix": "Elementy złączne > Wkręty i śruby"
+    }
+   ],
+   "ai": {
+    "category": "Elementy złączne > Wkręty i śruby",
+    "name": "Śruby M8 x 60 mm z nakrętką, 10 szt.",
+    "confidence": 0.96,
+    "reasoning": "Śruby z nakrętkami to elementy złączne z kategorii wkręty i śruby.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "fixed",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Brak wartości w polu wymaganym: kolumna 'Waga' jest wymagana"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 10,
+   "sku": "PR-1009",
+   "status": "ready",
+   "name": "Żarówka LED E27 10 W, ciepła biel",
+   "summary": "AI: nowa kategoria 98% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Żarówka LED E27 10W ciepła biel",
+     "after": "Żarówka LED E27 10 W, ciepła biel",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000007175587",
+     "after": "2000007175587",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "60 g",
+     "after": "60 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "14,99",
+     "after": "14,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Oswietlenie > Zarowki",
+     "after": "Oświetlenie > Żarówki",
+     "source": "reguła",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Ujednolicono zapis kategorii",
+     "field": "Kategoria",
+     "detail": "",
+     "fix": "Oświetlenie > Żarówki"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Żarówka LED E27 10W ciepła biel; pewność 98%",
+     "fix": "Żarówka LED E27 10 W, ciepła biel"
+    }
+   ],
+   "ai": {
+    "category": "Oświetlenie > Żarówki",
+    "name": "Żarówka LED E27 10 W, ciepła biel",
+    "confidence": 0.98,
+    "reasoning": "Żarówka LED z trzonkiem E27.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 11,
+   "sku": "PR-1010",
+   "status": "ready",
+   "name": "Żarówki LED GU10 5 W, 3 szt.",
+   "summary": "AI: kategoria 96% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "zarowka led gu10 5w x3",
+     "after": "Żarówki LED GU10 5 W, 3 szt.",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000007967519",
+     "after": "2000007967519",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "90g",
+     "after": "90 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "29,90",
+     "after": "29,90",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Oświetlenie > Żarówki",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: zarowka led gu10 5w x3; pewność 96%",
+     "fix": "Żarówki LED GU10 5 W, 3 szt."
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 96%",
+     "fix": "Oświetlenie > Żarówki"
+    }
+   ],
+   "ai": {
+    "category": "Oświetlenie > Żarówki",
+    "name": "Żarówki LED GU10 5 W, 3 szt.",
+    "confidence": 0.96,
+    "reasoning": "Zestaw żarówek LED z trzonkiem GU10.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 12,
+   "sku": "PR-1011",
+   "status": "ready",
+   "name": "Lampa wisząca loft czarna",
+   "summary": "AI: nowa kategoria 95%, 1,2 kg → 1200 g",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Lampa wisząca loft czarna",
+     "after": "Lampa wisząca loft czarna",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000008759441",
+     "after": "2000008759441",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,2 kg",
+     "after": "1200 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "189,00",
+     "after": "189,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Oświetleniee",
+     "after": "Oświetlenie > Lampy wewnętrzne",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1200"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Oświetleniee' (spoza drzewa kategorii); pewność 95%",
+     "fix": "Oświetlenie > Lampy wewnętrzne"
+    }
+   ],
+   "ai": {
+    "category": "Oświetlenie > Lampy wewnętrzne",
+    "name": "Lampa wisząca loft czarna",
+    "confidence": 0.95,
+    "reasoning": "Lampa wisząca z kloszem do wnętrz.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 13,
+   "sku": "PR-1012",
+   "status": "ready",
+   "name": "Lampa solarna ogrodowa wbijana",
+   "summary": "AI: kategoria 90%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Lampa solarna ogrodowa wbijana",
+     "after": "Lampa solarna ogrodowa wbijana",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000009551372",
+     "after": "2000009551372",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "250 g",
+     "after": "250 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "24,99",
+     "after": "24,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Oświetlenie > Lampy zewnętrzne",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 90%",
+     "fix": "Oświetlenie > Lampy zewnętrzne"
+    }
+   ],
+   "ai": {
+    "category": "Oświetlenie > Lampy zewnętrzne",
+    "name": "Lampa solarna ogrodowa wbijana",
+    "confidence": 0.9,
+    "reasoning": "Lampa solarna wbijana w ziemię; oświetlenie zewnętrzne, choć kojarzy się też z ogrodem.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 14,
+   "sku": "PR-1013",
+   "status": "ready",
+   "name": "Kinkiet zewnętrzny z czujnikiem ruchu",
+   "summary": "AI: nowa kategoria 95%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Kinkiet zewnętrzny z czujnikiem ruchu",
+     "after": "Kinkiet zewnętrzny z czujnikiem ruchu",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000010343300",
+     "after": "2000010343300",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "650 g",
+     "after": "650 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "119,00",
+     "after": "119,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Ogród",
+     "after": "Oświetlenie > Lampy zewnętrzne",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Ogród' (spoza drzewa kategorii); pewność 95%",
+     "fix": "Oświetlenie > Lampy zewnętrzne"
+    }
+   ],
+   "ai": {
+    "category": "Oświetlenie > Lampy zewnętrzne",
+    "name": "Kinkiet zewnętrzny z czujnikiem ruchu",
+    "confidence": 0.95,
+    "reasoning": "Oprawa ścienna IP44 montowana na zewnątrz.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 15,
+   "sku": "PR-1014",
+   "status": "review",
+   "name": "Garnek stalowy 5 l z pokrywką",
+   "summary": "Ten sam SKU w innym wierszu (+1)",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Garnek stalowy 5 l z pokrywką",
+     "after": "Garnek stalowy 5 l z pokrywką",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000011135232",
+     "after": "2000011135232",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,9 kg",
+     "after": "1900 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "89,99 zł",
+     "after": "89,99",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Kuchnia > Garnki i patelnie",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Ten sam SKU w innym wierszu",
+     "field": "SKU",
+     "detail": "ta sama wartość w wierszu 39; różnice: Cena",
+     "fix": ""
+    },
+    {
+     "severity": "critical",
+     "title": "Ten sam kod EAN w innym wierszu",
+     "field": "EAN",
+     "detail": "ta sama wartość w wierszu 39; różnice: Cena",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1900"
+    },
+    {
+     "severity": "fixed",
+     "title": "Cena zapisana jako liczba",
+     "field": "Cena",
+     "detail": "",
+     "fix": "89.99"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 98%",
+     "fix": "Kuchnia > Garnki i patelnie"
+    }
+   ],
+   "ai": {
+    "category": "Kuchnia > Garnki i patelnie",
+    "name": "Garnek stalowy 5 l z pokrywką",
+    "confidence": 0.98,
+    "reasoning": "Garnek ze stali nierdzewnej.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Ten sam SKU w innym wierszu: ta sama wartość w wierszu 39; różnice: Cena",
+    "Ten sam kod EAN w innym wierszu: ta sama wartość w wierszu 39; różnice: Cena"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 16,
+   "sku": "PR-1015",
+   "status": "ready",
+   "name": "Patelnia 28 cm z powłoką nieprzywierającą",
+   "summary": "AI: kategoria OK 98% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "PATELNIA 28CM NON-STICK",
+     "after": "Patelnia 28 cm z powłoką nieprzywierającą",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000011927165",
+     "after": "2000011927165",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1100g",
+     "after": "1100 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "79,00",
+     "after": "79,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Kuchnia > Garnki i patelnie",
+     "after": "Kuchnia > Garnki i patelnie",
+     "source": null,
+     "state": "same"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: PATELNIA 28CM NON-STICK; pewność 98%",
+     "fix": "Patelnia 28 cm z powłoką nieprzywierającą"
+    }
+   ],
+   "ai": {
+    "category": "Kuchnia > Garnki i patelnie",
+    "name": "Patelnia 28 cm z powłoką nieprzywierającą",
+    "confidence": 0.98,
+    "reasoning": "Patelnia z powłoką nieprzywierającą.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "kept",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 17,
+   "sku": "PR-1016",
+   "status": "ready",
+   "name": "Zestaw noży kuchennych 5 el. w bloku",
+   "summary": "AI: nowa kategoria 90%, 2,3 kg → 2300 g",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Zestaw noży kuchennych 5 el. w bloku",
+     "after": "Zestaw noży kuchennych 5 el. w bloku",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000012719097",
+     "after": "2000012719097",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "2,3 kg",
+     "after": "2300 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "1.299,00",
+     "after": "1299,00",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "różne",
+     "after": "Kuchnia > Przybory kuchenne",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "2300"
+    },
+    {
+     "severity": "fixed",
+     "title": "Cena zapisana jako liczba",
+     "field": "Cena",
+     "detail": "",
+     "fix": "1299.00"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'różne' (spoza drzewa kategorii); pewność 90%",
+     "fix": "Kuchnia > Przybory kuchenne"
+    }
+   ],
+   "ai": {
+    "category": "Kuchnia > Przybory kuchenne",
+    "name": "Zestaw noży kuchennych 5 el. w bloku",
+    "confidence": 0.9,
+    "reasoning": "Noże kuchenne to przybory kuchenne; drzewo nie ma osobnej kategorii na noże.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 18,
+   "sku": "PR-1017",
+   "status": "ready",
+   "name": "Szklane pojemniki na żywność, 3 szt.",
+   "summary": "AI: kategoria 97% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Pojemniki na żywność szklane 3 szt.",
+     "after": "Szklane pojemniki na żywność, 3 szt.",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000013511027",
+     "after": "2000013511027",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,4 kg",
+     "after": "1400 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "54,99",
+     "after": "54,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Kuchnia > Przechowywanie",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1400"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Pojemniki na żywność szklane 3 szt.; pewność 97%",
+     "fix": "Szklane pojemniki na żywność, 3 szt."
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Kuchnia > Przechowywanie"
+    }
+   ],
+   "ai": {
+    "category": "Kuchnia > Przechowywanie",
+    "name": "Szklane pojemniki na żywność, 3 szt.",
+    "confidence": 0.97,
+    "reasoning": "Hermetyczne pojemniki do przechowywania żywności.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 19,
+   "sku": "PR-1018",
+   "status": "review",
+   "name": "Deska do krojenia bambusowa",
+   "summary": "Cena musi być większa od zera",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Deska do krojenia bambusowa",
+     "after": "Deska do krojenia bambusowa",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000014302952",
+     "after": "2000014302952",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "800 g",
+     "after": "800 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "0",
+     "after": "",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Kuchnia",
+     "after": "Kuchnia > Przybory kuchenne",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Cena musi być większa od zera",
+     "field": "Cena",
+     "detail": "podano 0 zł",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Kuchnia' (spoza drzewa kategorii); pewność 95%",
+     "fix": "Kuchnia > Przybory kuchenne"
+    }
+   ],
+   "ai": {
+    "category": "Kuchnia > Przybory kuchenne",
+    "name": "Deska do krojenia bambusowa",
+    "confidence": 0.95,
+    "reasoning": "Deska do krojenia to przybór kuchenny.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Cena musi być większa od zera: podano 0 zł"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 20,
+   "sku": "PR-1019",
+   "status": "ready",
+   "name": "Sekator nożycowy",
+   "summary": "AI: nowa kategoria 88%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Sekator nożycowy",
+     "after": "Sekator nożycowy",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000015094887",
+     "after": "2000015094887",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "230 g",
+     "after": "230 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "45,00",
+     "after": "45,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Narzędzia > Ręczne",
+     "after": "Ogród > Narzędzia ogrodowe",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Narzędzia > Ręczne' (inna kategoria z drzewa); pewność 88%",
+     "fix": "Ogród > Narzędzia ogrodowe"
+    }
+   ],
+   "ai": {
+    "category": "Ogród > Narzędzia ogrodowe",
+    "name": "Sekator nożycowy",
+    "confidence": 0.88,
+    "reasoning": "Sekator do gałęzi służy do prac w ogrodzie, choć jest też narzędziem ręcznym.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 21,
+   "sku": "PR-1020",
+   "status": "ready",
+   "name": "Wąż ogrodowy 1/2 cala 20 m",
+   "summary": "AI: kategoria 97%, 2,1 kg → 2100 g",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Wąż ogrodowy 1/2 cala 20 m",
+     "after": "Wąż ogrodowy 1/2 cala 20 m",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000015886819",
+     "after": "2000015886819",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "2,1 kg",
+     "after": "2100 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "69,99",
+     "after": "69,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Ogród > Nawadnianie",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "2100"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Ogród > Nawadnianie"
+    }
+   ],
+   "ai": {
+    "category": "Ogród > Nawadnianie",
+    "name": "Wąż ogrodowy 1/2 cala 20 m",
+    "confidence": 0.97,
+    "reasoning": "Wąż ogrodowy do podlewania.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 22,
+   "sku": "PR-1021",
+   "status": "review",
+   "name": "Konewka 10 l",
+   "summary": "Nie można ustalić wagi",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Konewka 10 l",
+     "after": "Konewka 10 l",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000016678741",
+     "after": "2000016678741",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "10 l",
+     "after": "",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "29,99",
+     "after": "29,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Ogród > Nawadnianie",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Nie można ustalić wagi",
+     "field": "Waga",
+     "detail": "podano objętość (l/ml), brak przelicznika na gramy",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 86%",
+     "fix": "Ogród > Nawadnianie"
+    }
+   ],
+   "ai": {
+    "category": "Ogród > Nawadnianie",
+    "name": "Konewka 10 l",
+    "confidence": 0.86,
+    "reasoning": "Konewka służy do podlewania, najbliżej jej do nawadniania.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Nie można ustalić wagi: podano objętość (l/ml), brak przelicznika na gramy"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 23,
+   "sku": "PR-1022",
+   "status": "ready",
+   "name": "Doniczka ceramiczna 20 cm",
+   "summary": "AI: nowa kategoria 97% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Doniczka ceramiczna 20cm",
+     "after": "Doniczka ceramiczna 20 cm",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000017470672",
+     "after": "2000017470672",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,1 kg",
+     "after": "1100 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "34,90",
+     "after": "34,90",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "doniczki",
+     "after": "Ogród > Doniczki",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1100"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Doniczka ceramiczna 20cm; pewność 97%",
+     "fix": "Doniczka ceramiczna 20 cm"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'doniczki' (spoza drzewa kategorii); pewność 97%",
+     "fix": "Ogród > Doniczki"
+    }
+   ],
+   "ai": {
+    "category": "Ogród > Doniczki",
+    "name": "Doniczka ceramiczna 20 cm",
+    "confidence": 0.97,
+    "reasoning": "Ceramiczna doniczka z otworem odpływowym.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 24,
+   "sku": "PR-1023",
+   "status": "ready",
+   "name": "Osłonka wisząca na doniczkę, makrama",
+   "summary": "AI: kategoria 84% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Osłonka na doniczkę wisząca makrama",
+     "after": "Osłonka wisząca na doniczkę, makrama",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000018262603",
+     "after": "2000018262603",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "150 g",
+     "after": "150 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "27,99",
+     "after": "27,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Ogród > Doniczki",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Osłonka na doniczkę wisząca makrama; pewność 84%",
+     "fix": "Osłonka wisząca na doniczkę, makrama"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 84%",
+     "fix": "Ogród > Doniczki"
+    }
+   ],
+   "ai": {
+    "category": "Ogród > Doniczki",
+    "name": "Osłonka wisząca na doniczkę, makrama",
+    "confidence": 0.84,
+    "reasoning": "Osłonka na doniczkę pasuje do doniczek, choć bywa traktowana jak dekoracja.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 25,
+   "sku": "PR-1024",
+   "status": "ready",
+   "name": "Regał metalowy, 5 półek, 180 x 90 x 40",
+   "summary": "AI: kategoria 97% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Regał metalowy 5 półek 180x90x40",
+     "after": "Regał metalowy, 5 półek, 180 x 90 x 40",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000019054535",
+     "after": "2000019054535",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "14 kg",
+     "after": "14000 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "249,00",
+     "after": "249,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Meble > Półki i regały",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "14000"
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Regał metalowy 5 półek 180x90x40; pewność 97%",
+     "fix": "Regał metalowy, 5 półek, 180 x 90 x 40"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Meble > Półki i regały"
+    }
+   ],
+   "ai": {
+    "category": "Meble > Półki i regały",
+    "name": "Regał metalowy, 5 półek, 180 x 90 x 40",
+    "confidence": 0.97,
+    "reasoning": "Regał metalowy z półkami.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "filled",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 26,
+   "sku": "PR-1025",
+   "status": "ready",
+   "name": "Półka ścienna dębowa 80 cm",
+   "summary": "AI: nowa kategoria 97%, 2,4 kg → 2400 g",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Półka ścienna dębowa 80 cm",
+     "after": "Półka ścienna dębowa 80 cm",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000019846468",
+     "after": "2000019846468",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "2,4 kg",
+     "after": "2400 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "59,00",
+     "after": "59,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Meble > Polki i regaly",
+     "after": "Meble > Półki i regały",
+     "source": "reguła",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "2400"
+    },
+    {
+     "severity": "fixed",
+     "title": "Ujednolicono zapis kategorii",
+     "field": "Kategoria",
+     "detail": "",
+     "fix": "Meble > Półki i regały"
+    }
+   ],
+   "ai": {
+    "category": "Meble > Półki i regały",
+    "name": "Półka ścienna dębowa 80 cm",
+    "confidence": 0.97,
+    "reasoning": "Półka ścienna z drewna.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 27,
+   "sku": "PR-1026",
+   "status": "review",
+   "name": "Taboret drewniany",
+   "summary": "Brak wartości w polu wymaganym",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Taboret drewniany",
+     "after": "Taboret drewniany",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000020638397",
+     "after": "2000020638397",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "",
+     "after": "",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "69,00",
+     "after": "69,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Meble > Stoliki i taborety",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Brak wartości w polu wymaganym",
+     "field": "Waga",
+     "detail": "kolumna 'Waga' jest wymagana",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 96%",
+     "fix": "Meble > Stoliki i taborety"
+    }
+   ],
+   "ai": {
+    "category": "Meble > Stoliki i taborety",
+    "name": "Taboret drewniany",
+    "confidence": 0.96,
+    "reasoning": "Taboret z drewna sosnowego.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Brak wartości w polu wymaganym: kolumna 'Waga' jest wymagana"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 28,
+   "sku": "PR-1027",
+   "status": "ready",
+   "name": "Krzesło ogrodowe składane",
+   "summary": "AI: nowa kategoria 95%, 3,5 kg → 3500 g",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Krzesło ogrodowe składane",
+     "after": "Krzesło ogrodowe składane",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000021430327",
+     "after": "2000021430327",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "3,5 kg",
+     "after": "3500 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "89,00",
+     "after": "89,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Ogród",
+     "after": "Meble > Meble ogrodowe",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "3500"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Ogród' (spoza drzewa kategorii); pewność 95%",
+     "fix": "Meble > Meble ogrodowe"
+    }
+   ],
+   "ai": {
+    "category": "Meble > Meble ogrodowe",
+    "name": "Krzesło ogrodowe składane",
+    "confidence": 0.95,
+    "reasoning": "Składane krzesło do ogrodu i na balkon.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 29,
+   "sku": "PR-1028",
+   "status": "review",
+   "name": "Stolik kawowy okrągły",
+   "summary": "Cena poza zakresem cen sklepu",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Stolik kawowy okrągły",
+     "after": "Stolik kawowy okrągły",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000022222259",
+     "after": "2000022222259",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "6 kg",
+     "after": "6000 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "8999,00",
+     "after": "8999,00",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Meble",
+     "after": "Meble > Stoliki i taborety",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Cena poza zakresem cen sklepu",
+     "field": "Cena",
+     "detail": "8 999,00 zł to więcej niż górna granica 5 000,00 zł",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "6000"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'Meble' (spoza drzewa kategorii); pewność 96%",
+     "fix": "Meble > Stoliki i taborety"
+    }
+   ],
+   "ai": {
+    "category": "Meble > Stoliki i taborety",
+    "name": "Stolik kawowy okrągły",
+    "confidence": 0.96,
+    "reasoning": "Stolik kawowy to mebel z kategorii stoliki i taborety.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "fixed",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Cena poza zakresem cen sklepu: 8 999,00 zł to więcej niż górna granica 5 000,00 zł"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 30,
+   "sku": "PR-1029",
+   "status": "review",
+   "name": "Uniwersalny organizer 3w1",
+   "summary": "AI niepewne: Przechowywanie, 48%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Uniwersalny organizer 3w1",
+     "after": "Uniwersalny organizer 3w1",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000023014181",
+     "after": "2000023014181",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "350 g",
+     "after": "350 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "39,99",
+     "after": "39,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Pozostałe",
+     "after": "Kuchnia > Przechowywanie",
+     "source": "AI",
+     "state": "warning"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "warning",
+     "title": "Propozycja AI poniżej progu pewności",
+     "field": "Kategoria",
+     "detail": "propozycja: Kuchnia > Przechowywanie, pewność 48% (próg 80%); decyzja należy do człowieka",
+     "fix": ""
+    }
+   ],
+   "ai": {
+    "category": "Kuchnia > Przechowywanie",
+    "name": "Organizer uniwersalny 3w1",
+    "confidence": 0.48,
+    "reasoning": "Opis wskazuje szufladę, warsztat i kuchnię; produkt pasuje do kilku działów.",
+    "segment": "",
+    "applied": false,
+    "name_changed": false
+   },
+   "category_outcome": "review",
+   "data_error": false,
+   "fixed": false,
+   "reasons": [
+    "niska pewność AI (48%, próg 80%): propozycja Kuchnia > Przechowywanie"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 31,
+   "sku": "PR-1030",
+   "status": "review",
+   "name": "ZEST. MONT. 120EL.",
+   "summary": "AI niepewne: Wkręty i śruby, 52%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "ZEST. MONT. 120EL.",
+     "after": "ZEST. MONT. 120EL.",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000023806113",
+     "after": "2000023806113",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,8 kg",
+     "after": "1800 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "79,99",
+     "after": "79,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Elementy złączne > Wkręty i śruby",
+     "source": "AI",
+     "state": "warning"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "warning",
+     "title": "Propozycja AI poniżej progu pewności",
+     "field": "Kategoria",
+     "detail": "propozycja: Elementy złączne > Wkręty i śruby, pewność 52% (próg 80%); decyzja należy do człowieka",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1800"
+    }
+   ],
+   "ai": {
+    "category": "Elementy złączne > Wkręty i śruby",
+    "name": "Zestaw montażowy 120 el.",
+    "confidence": 0.52,
+    "reasoning": "Skrót sugeruje zestaw montażowy; bez opisu nie wiadomo, czy to wkręty i kołki, czy narzędzia.",
+    "segment": "",
+    "applied": false,
+    "name_changed": false
+   },
+   "category_outcome": "review",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [
+    "niska pewność AI (52%, próg 80%): propozycja Elementy złączne > Wkręty i śruby"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 32,
+   "sku": "PR-1031",
+   "status": "review",
+   "name": "Taśma LED 5 m z pilotem",
+   "summary": "AI niepewne: Lampy wewnętrzne, 68%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Taśma LED 5 m z pilotem",
+     "after": "Taśma LED 5 m z pilotem",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000024598048",
+     "after": "2000024598048",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "300 g",
+     "after": "300 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "59,99",
+     "after": "59,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Elektronarzędzia",
+     "after": "Oświetlenie > Lampy wewnętrzne",
+     "source": "AI",
+     "state": "warning"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "warning",
+     "title": "Propozycja AI poniżej progu pewności",
+     "field": "Kategoria",
+     "detail": "propozycja: Oświetlenie > Lampy wewnętrzne, pewność 68% (próg 80%); decyzja należy do człowieka",
+     "fix": ""
+    }
+   ],
+   "ai": {
+    "category": "Oświetlenie > Lampy wewnętrzne",
+    "name": "Taśma LED 5 m z pilotem",
+    "confidence": 0.68,
+    "reasoning": "Oświetlenie do wnętrz, ale taśma LED to nie lampa ani żarówka; drzewo nie ma dla niej miejsca.",
+    "segment": "",
+    "applied": false,
+    "name_changed": false
+   },
+   "category_outcome": "review",
+   "data_error": false,
+   "fixed": false,
+   "reasons": [
+    "niska pewność AI (68%, próg 80%): propozycja Oświetlenie > Lampy wewnętrzne"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 33,
+   "sku": "PR-1032",
+   "status": "review",
+   "name": "Rękawice robocze powlekane rozm. 10",
+   "summary": "AI niepewne: Narzędzia ogrodowe, 58%",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Rękawice robocze powlekane rozm. 10",
+     "after": "Rękawice robocze powlekane rozm. 10",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000025389973",
+     "after": "2000025389973",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "80 g",
+     "after": "80 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "7,99",
+     "after": "7,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "Ogród > Narzędzia ogrodowe",
+     "after": "Ogród > Narzędzia ogrodowe",
+     "source": null,
+     "state": "warning"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "warning",
+     "title": "Propozycja AI poniżej progu pewności",
+     "field": "Kategoria",
+     "detail": "propozycja: Ogród > Narzędzia ogrodowe, pewność 58% (próg 80%); decyzja należy do człowieka",
+     "fix": ""
+    }
+   ],
+   "ai": {
+    "category": "Ogród > Narzędzia ogrodowe",
+    "name": "Rękawice robocze powlekane, rozmiar 10",
+    "confidence": 0.58,
+    "reasoning": "Rękawice do ogrodu, na budowę i do warsztatu; drzewo nie ma kategorii na odzież roboczą.",
+    "segment": "",
+    "applied": false,
+    "name_changed": false
+   },
+   "category_outcome": "review",
+   "data_error": false,
+   "fixed": false,
+   "reasons": [
+    "niska pewność AI (58%, próg 80%): propozycja Ogród > Narzędzia ogrodowe"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 34,
+   "sku": "PR-1033",
+   "status": "ready",
+   "name": "Wiertła do betonu, zestaw 5 szt., 4-10 mm",
+   "summary": "AI: nowa kategoria 83% + nazwa",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Wiertła do betonu zestaw 5szt 4-10mm",
+     "after": "Wiertła do betonu, zestaw 5 szt., 4-10 mm",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000026181903",
+     "after": "2000026181903",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "250 g",
+     "after": "250 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "29,99",
+     "after": "29,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "akcesoria",
+     "after": "Narzędzia > Elektronarzędzia",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Wiertła do betonu zestaw 5szt 4-10mm; pewność 83%",
+     "fix": "Wiertła do betonu, zestaw 5 szt., 4-10 mm"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria poprawiona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku 'akcesoria' (spoza drzewa kategorii); pewność 83%",
+     "fix": "Narzędzia > Elektronarzędzia"
+    }
+   ],
+   "ai": {
+    "category": "Narzędzia > Elektronarzędzia",
+    "name": "Wiertła do betonu, zestaw 5 szt., 4-10 mm",
+    "confidence": 0.83,
+    "reasoning": "Wiertła to osprzęt do wiertarki; najbliższa kategoria w drzewie to elektronarzędzia.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "fixed",
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 35,
+   "sku": "PR-1034",
+   "status": "review",
+   "name": "Szczypce uniwersalne 180 mm",
+   "summary": "Kod EAN z literówką (nie zgadza się ostatnia cyfra)",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Szczypce uniwersalne 180mm",
+     "after": "Szczypce uniwersalne 180 mm",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000026973839",
+     "after": "",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "320 g",
+     "after": "320 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "32,00",
+     "after": "32,00",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Narzędzia > Ręczne",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Kod EAN z literówką (nie zgadza się ostatnia cyfra)",
+     "field": "EAN",
+     "detail": "ostatnia cyfra to 9, a z pierwszych 12 cyfr wychodzi 6: w kodzie jest literówka",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Szczypce uniwersalne 180mm; pewność 97%",
+     "fix": "Szczypce uniwersalne 180 mm"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Narzędzia > Ręczne"
+    }
+   ],
+   "ai": {
+    "category": "Narzędzia > Ręczne",
+    "name": "Szczypce uniwersalne 180 mm",
+    "confidence": 0.97,
+    "reasoning": "Szczypce kombinerki to narzędzie ręczne.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "filled",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Kod EAN z literówką (nie zgadza się ostatnia cyfra): ostatnia cyfra to 9, a z pierwszych 12 cyfr wychodzi 6: w kodzie jest literówka"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 36,
+   "sku": "PR-1035",
+   "status": "review",
+   "name": "Kotwy stalowe M10 z hakiem, 4 szt.",
+   "summary": "Kod EAN nie ma 13 cyfr",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Kotwa stalowa M10 z hakiem 4 szt.",
+     "after": "Kotwy stalowe M10 z hakiem, 4 szt.",
+     "source": "AI",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2,00002E+12",
+     "after": "",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "400 g",
+     "after": "400 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "18,49",
+     "after": "18,49",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Elementy złączne > Kołki i kotwy",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Kod EAN nie ma 13 cyfr",
+     "field": "EAN",
+     "detail": "zapis naukowy z Excela (np. 2,01E+12), końcowe cyfry zostały utracone",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Nazwa poprawiona przez AI",
+     "field": "Nazwa",
+     "detail": "w pliku: Kotwa stalowa M10 z hakiem 4 szt.; pewność 97%",
+     "fix": "Kotwy stalowe M10 z hakiem, 4 szt."
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Elementy złączne > Kołki i kotwy"
+    }
+   ],
+   "ai": {
+    "category": "Elementy złączne > Kołki i kotwy",
+    "name": "Kotwy stalowe M10 z hakiem, 4 szt.",
+    "confidence": 0.97,
+    "reasoning": "Kotwy rozporowe do betonu.",
+    "segment": "",
+    "applied": true,
+    "name_changed": true
+   },
+   "category_outcome": "filled",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Kod EAN nie ma 13 cyfr: zapis naukowy z Excela (np. 2,01E+12), końcowe cyfry zostały utracone"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 37,
+   "sku": "PR-1036",
+   "status": "review",
+   "name": "Nożyce do żywopłotu",
+   "summary": "Kod EAN z literówką (nie zgadza się ostatnia cyfra)",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Nożyce do żywopłotu",
+     "after": "Nożyce do żywopłotu",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000028557693",
+     "after": "",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,1 kg",
+     "after": "1100 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "64,99",
+     "after": "64,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Ogród > Narzędzia ogrodowe",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Kod EAN z literówką (nie zgadza się ostatnia cyfra)",
+     "field": "EAN",
+     "detail": "ostatnia cyfra to 3, a z pierwszych 12 cyfr wychodzi 0: w kodzie jest literówka",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1100"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 97%",
+     "fix": "Ogród > Narzędzia ogrodowe"
+    }
+   ],
+   "ai": {
+    "category": "Ogród > Narzędzia ogrodowe",
+    "name": "Nożyce do żywopłotu",
+    "confidence": 0.97,
+    "reasoning": "Ręczne nożyce do żywopłotu to narzędzie ogrodowe.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Kod EAN z literówką (nie zgadza się ostatnia cyfra): ostatnia cyfra to 3, a z pierwszych 12 cyfr wychodzi 0: w kodzie jest literówka"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 38,
+   "sku": "PR-1001",
+   "status": "skipped",
+   "name": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+   "summary": "identyczny z wierszem 2: pominięty",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "  Młotek ślusarski 500 g  z trzonkiem z włókna szklanego",
+     "after": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000000840147",
+     "after": "2000000840147",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "0,5 kg",
+     "after": "500 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "34.99",
+     "after": "34,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "",
+     "source": null,
+     "state": "same"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "500"
+    },
+    {
+     "severity": "fixed",
+     "title": "Usunięto zbędne spacje",
+     "field": "Nazwa",
+     "detail": "",
+     "fix": "Młotek ślusarski 500 g z trzonkiem z włókna szklanego"
+    },
+    {
+     "severity": "fixed",
+     "title": "Zduplikowany wiersz pominięty",
+     "field": "SKU",
+     "detail": "identyczny z wierszem 2",
+     "fix": "pominięto w imporcie"
+    }
+   ],
+   "ai": null,
+   "category_outcome": null,
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": false,
+   "duplicate_of": 2
+  },
+  {
+   "row": 39,
+   "sku": "PR-1014",
+   "status": "review",
+   "name": "Garnek stalowy 5 l z pokrywką",
+   "summary": "Ten sam SKU w innym wierszu (+1)",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Garnek stalowy 5 l z pokrywką",
+     "after": "Garnek stalowy 5 l z pokrywką",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000011135232",
+     "after": "2000011135232",
+     "source": null,
+     "state": "error"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "1,9 kg",
+     "after": "1900 g",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "99,99",
+     "after": "99,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "Kuchnia > Garnki i patelnie",
+     "source": "AI",
+     "state": "changed"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "critical",
+     "title": "Ten sam SKU w innym wierszu",
+     "field": "SKU",
+     "detail": "ta sama wartość w wierszu 15; różnice: Cena",
+     "fix": ""
+    },
+    {
+     "severity": "critical",
+     "title": "Ten sam kod EAN w innym wierszu",
+     "field": "EAN",
+     "detail": "ta sama wartość w wierszu 15; różnice: Cena",
+     "fix": ""
+    },
+    {
+     "severity": "fixed",
+     "title": "Waga przeliczona na gramy",
+     "field": "Waga",
+     "detail": "",
+     "fix": "1900"
+    },
+    {
+     "severity": "fixed",
+     "title": "Kategoria uzupełniona przez AI",
+     "field": "Kategoria",
+     "detail": "w pliku pusto; pewność 98%",
+     "fix": "Kuchnia > Garnki i patelnie"
+    }
+   ],
+   "ai": {
+    "category": "Kuchnia > Garnki i patelnie",
+    "name": "Garnek stalowy 5 l z pokrywką",
+    "confidence": 0.98,
+    "reasoning": "Garnek ze stali nierdzewnej.",
+    "segment": "",
+    "applied": true,
+    "name_changed": false
+   },
+   "category_outcome": "filled",
+   "data_error": true,
+   "fixed": true,
+   "reasons": [
+    "Ten sam SKU w innym wierszu: ta sama wartość w wierszu 15; różnice: Cena",
+    "Ten sam kod EAN w innym wierszu: ta sama wartość w wierszu 15; różnice: Cena"
+   ],
+   "master": null,
+   "to_ai": true,
+   "duplicate_of": null
+  },
+  {
+   "row": 40,
+   "sku": "PR-1006",
+   "status": "skipped",
+   "name": "KOLKI ROZPOROWE 8MM 50SZT",
+   "summary": "identyczny z wierszem 7: pominięty",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "KOLKI ROZPOROWE 8MM 50SZT",
+     "after": "KOLKI ROZPOROWE 8MM 50SZT",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2000004799793",
+     "after": "2000004799793",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "150 g",
+     "after": "150 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "12,99 zł",
+     "after": "12,99",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "",
+     "source": null,
+     "state": "same"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Cena zapisana jako liczba",
+     "field": "Cena",
+     "detail": "",
+     "fix": "12.99"
+    },
+    {
+     "severity": "fixed",
+     "title": "Zduplikowany wiersz pominięty",
+     "field": "SKU",
+     "detail": "identyczny z wierszem 7",
+     "fix": "pominięto w imporcie"
+    }
+   ],
+   "ai": null,
+   "category_outcome": null,
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": false,
+   "duplicate_of": 7
+  },
+  {
+   "row": 41,
+   "sku": "PR-1020",
+   "status": "skipped",
+   "name": "Wąż ogrodowy 1/2 cala 20 m",
+   "summary": "identyczny z wierszem 21: pominięty",
+   "cells": [
+    {
+     "key": "name",
+     "label": "Nazwa",
+     "before": "Wąż ogrodowy 1/2 cala 20 m",
+     "after": "Wąż ogrodowy 1/2 cala 20 m",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "ean",
+     "label": "EAN",
+     "before": "2 000015 886819",
+     "after": "2000015886819",
+     "source": "reguła",
+     "state": "changed"
+    },
+    {
+     "key": "weight",
+     "label": "Waga",
+     "before": "2100 g",
+     "after": "2100 g",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "price",
+     "label": "Cena",
+     "before": "69,99",
+     "after": "69,99",
+     "source": null,
+     "state": "same"
+    },
+    {
+     "key": "category",
+     "label": "Kategoria",
+     "before": "",
+     "after": "",
+     "source": null,
+     "state": "same"
+    }
+   ],
+   "issues": [
+    {
+     "severity": "fixed",
+     "title": "Usunięto zbędne spacje",
+     "field": "SKU",
+     "detail": "",
+     "fix": "PR-1020"
+    },
+    {
+     "severity": "fixed",
+     "title": "Usunięto spacje i myślniki z EAN",
+     "field": "EAN",
+     "detail": "",
+     "fix": "2000015886819"
+    },
+    {
+     "severity": "fixed",
+     "title": "Zduplikowany wiersz pominięty",
+     "field": "SKU",
+     "detail": "identyczny z wierszem 21",
+     "fix": "pominięto w imporcie"
+    }
+   ],
+   "ai": null,
+   "category_outcome": null,
+   "data_error": false,
+   "fixed": true,
+   "reasons": [],
+   "master": null,
+   "to_ai": false,
+   "duplicate_of": 21
+  }
+ ],
+ "downloads": {
+  "input": "downloads/01/produkty_sklep.xlsx",
+  "csv": "downloads/01/clean_import.csv",
+  "errors": "downloads/01/error_report.xlsx",
+  "review": "downloads/01/manual_review.xlsx",
+  "ai": "downloads/01/ai_odpowiedzi.json"
+ }
+}

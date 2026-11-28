@@ -1,0 +1,90 @@
+{
+ "index.html": {
+  "meta_title": [
+   "<title>Walidator danych produktowych: demo</title>",
+   "<meta name=\"description\" content=\"Demo narzędzia, które porządkuje plik Excel z produktami sklepu: AI przypisuje kategorie z drzewa sklepu i poprawia nazwy z wynikiem pewności, a EAN, ceny, wagi i duplikaty sprawdza zwykły kod.\">"
+  ],
+  "meta_og": [
+   "<meta property=\"og:title\" content=\"Walidator danych produktowych: demo\">",
+   "<meta property=\"og:description\" content=\"Plik z produktami przed importem do sklepu: kategorie z drzewa i nazwy od AI z wynikiem pewności, twarde reguły w kodzie, wątpliwe wiersze do ręcznej weryfikacji.\">",
+   "<meta property=\"og:url\" content=\"https://walidator-demo.vercel.app/\">",
+   "<meta property=\"og:image\" content=\"https://walidator-demo.vercel.app/share.jpg\">"
+  ],
+  "meta_canonical": [
+   "<link rel=\"canonical\" href=\"https://walidator-demo.vercel.app/\">"
+  ],
+  "nav_logo": [
+   "    <a class=\"nav__logo\" href=\"#top\">Walidator danych</a>"
+  ],
+  "repo_link": [
+   "      <div class=\"nav__item\"><a class=\"nav__link\" href=\"https://github.com/majchrzakfilip5-sketch/walidator-demo\" data-repo>Kod</a></div>"
+  ],
+  "hero": [
+   "        <h1 id=\"hero-h\">Walidator danych produktowych: demo</h1>",
+   "        <p class=\"hero__lead\">Fikcyjny sklep z artykułami do domu i majsterkowania, 40 celowo zabałaganionych wierszy. AI przypisuje każdemu produktowi kategorię z drzewa sklepu i proponuje czystszą nazwę, z wynikiem pewności. <span data-fact=\"lead\">Z 40 wierszy 23 trafiają od razu do importu, 14 do ręcznej weryfikacji, a 3 duplikaty zostają pominięte.</span></p>"
+  ],
+  "repo_link_2": [
+   "          <a class=\"btn btn--secondary\" href=\"https://github.com/majchrzakfilip5-sketch/walidator-demo\" data-repo>Zobacz kod na GitHubie</a>"
+  ],
+  "podglad_liczby": [
+   "                <span class=\"ui-win__nav\">Gotowe<em data-fact=\"ready\">0</em></span>",
+   "                <span class=\"ui-win__nav\">Do weryfikacji<em data-fact=\"review\">0</em></span>"
+  ],
+  "podglad_wiersze": [],
+  "karta_wyniku": [
+   "          <div class=\"result-card__line\"><i>✓</i><span>Kategorie od AI: <b data-fact=\"cat_phrase\">0 uzupełnionych, 0 poprawionych</b></span></div>",
+   "          <div class=\"result-card__line\"><i>✓</i><span>Niepewne: <b data-fact=\"ai_phrase\">0 poniżej progu</b>, do człowieka</span></div>",
+   "          <div class=\"result-card__line\"><i>✓</i><span>Reguły: <b data-fact=\"fixes_phrase\">0 poprawek formatu</b></span></div>",
+   "          <div class=\"result-card__line\"><i>✓</i><span><b data-fact=\"ready_rows\">0 do importu</b>, <span data-fact=\"review_rows\">0 do weryfikacji</span>, <span data-fact=\"skipped_rows\">0 duplikatów pominiętych</span></span></div>"
+  ],
+  "kolumny_tabeli": [
+   "              <th scope=\"col\">Waga</th><th scope=\"col\" class=\"is-num\">Cena</th>"
+  ],
+  "opis_regul": [
+   "          <p class=\"t-lead\">Twarde reguły sprawdza zwykły kod w Pythonie: sumę kontrolną EAN, ceny, wagi, duplikaty i formaty. AI dostaje tylko nazwę i opis produktu, wybiera kategorię z drzewa sklepu i proponuje czystszą nazwę, a jego odpowiedź też sprawdza kod.</p>"
+  ],
+  "lista_regul": [
+   "            <li>Pewność co najmniej <span data-fact=\"threshold\">80%</span>: kategoria i nazwa od AI wchodzą do danych automatycznie. Poniżej progu nic się nie zmienia, a wiersz trafia do ręcznej weryfikacji z propozycją AI.</li>",
+   "            <li>AI wybiera wyłącznie z drzewa kategorii i nie może zmieniać liczb w nazwie: odpowiedź spoza drzewa albo nazwa z innymi liczbami jest odrzucana przez kod.</li>"
+  ],
+  "nota_ai": [
+   "          <p class=\"honest-note\"><b>Uczciwie o AI w tym demie.</b> Strona nie łączy się z żadnym modelem. Odpowiedzi AI (kategoria, nazwa, pewność i uzasadnienie) zostały przygotowane wcześniej i zapisane w pliku, a narzędzie je odtwarza i sprawdza tą samą walidacją, co odpowiedź z API. Przygotował je model językowy, osobno dla każdego produktu, wyłącznie na podstawie nazwy i opisu. Z kluczem API to samo narzędzie pyta model na żywo. <a class=\"link\" data-download=\"ai\" href=\"downloads/01/ai_odpowiedzi.json\" download>Pobierz zapisane odpowiedzi AI</a></p>"
+  ],
+  "repo_link_3": [
+   "          <a class=\"link\" data-repo href=\"https://github.com/majchrzakfilip5-sketch/walidator-demo\">Zobacz kod na GitHubie</a>"
+  ],
+  "diagram": [
+   "          <div class=\"dg\" data-diagram><script type=\"application/json\" id=\"how-diagram\">{}</script></div>"
+  ],
+  "repo_link_4": [
+   "        <li><span class=\"contact__k\">Kod</span><a data-repo href=\"https://github.com/majchrzakfilip5-sketch/walidator-demo\">Repozytorium na GitHubie</a></li>"
+  ],
+  "nota_marki": [
+   "      <span>Dane w demie są fikcyjne: produkty, kody EAN i ceny wymyślono na potrzeby pokazu.</span>"
+  ]
+ },
+ "app.js": {
+  "kolspan": [
+   "    : '<tr><td class=\"sheet__empty\" colspan=\"7\">Brak wierszy w tej grupie.</td></tr>';"
+  ]
+ },
+ "app.css": {
+  "szerokosc_tabeli": [
+   ".sheet { width: 100%; min-width: 900px; border-collapse: separate; border-spacing: 0; table-layout: fixed; font-size: 13px; line-height: 18px; color: var(--u-text-2); }"
+  ],
+  "szerokosci_kolumn": [],
+  "szerokosci_kolumn_2": [
+   ".sheet thead th:nth-child(3) { width: 126px; }",
+   ".sheet thead th:nth-child(4) { width: 76px; }",
+   ".sheet thead th:nth-child(5) { width: 82px; }",
+   ".sheet thead th:nth-child(6) { width: 316px; }"
+  ],
+  "blok_ai": [
+   ".honest-note { margin: 0; padding: 14px 16px; border-radius: 10px; background: var(--g-alt, var(--surface)); font-size: 15px; line-height: 1.55; color: var(--ink); }",
+   ".honest-note .link { display: inline-block; margin-top: 6px; }"
+  ],
+  "szerokosc_tabeli_2": [
+   "  .sheet { min-width: 880px; }"
+  ]
+ }
+}

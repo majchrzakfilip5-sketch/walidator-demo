@@ -1,0 +1,14 @@
+{
+ "generated_at": "2026-11-28T12:30:06",
+ "repo_url": "https://github.com/majchrzakfilip5-sketch/walidator-demo",
+ "samples": [
+  {
+   "id": "01",
+   "file": "produkty_sklep.xlsx",
+   "label": "Sklep: dom i majsterkowanie",
+   "short": "Dom i majsterkowanie",
+   "description": "Połowa kategorii pusta, reszta pomieszana; skróty w nazwach, błędne EAN, dziwne ceny, braki wag, duplikaty.",
+   "rows": 40
+  }
+ ]
+}
